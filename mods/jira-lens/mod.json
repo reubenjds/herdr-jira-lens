@@ -1,0 +1,3 @@
+{ "place": "none", "title": "Jira Lens",
+  "overlay": { "kind": "popup", "at": "top", "offset": 40, "width": 720, "height": 0.8 },
+  "palette": [{ "title": "Jira Lens: read the ticket for this terminal (read-only)", "command": "mod.open", "args": { "name": "jira-lens" }, "words": "jira ticket issue key branch epic read" }] }
