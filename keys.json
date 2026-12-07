@@ -1,0 +1,8 @@
+{
+  "global": {
+    "cmd-j": "mod.open:jira-lens"
+  },
+  "terminal": {
+    "cmd-j": "mod.open:jira-lens"
+  }
+}
